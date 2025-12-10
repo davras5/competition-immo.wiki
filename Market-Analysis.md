@@ -12,7 +12,7 @@
 |--------|---------|
 | **Market gap** | No existing tool combines competition jury workflows with sustainability framework evaluation |
 | **Direct competitors** | 0 — Market is underserved |
-| **Adjacent competitors** | ~10 tools in fragmented categories |
+| **Adjacent competitors** | ~25+ tools in fragmented categories |
 | **Competitive density** | Low — greenfield opportunity |
 | **Regulatory tailwind** | Strong — EPBD 2024, EU Taxonomy, Swiss CO₂ Act |
 | **USP viability** | High — unique positioning at intersection of two mature markets |
@@ -132,9 +132,164 @@ No SaaS product combines:
 
 ---
 
-## 4. Regulatory Drivers
+## 4. Adjacent Market Segment: Early Design Analysis Tools
 
-### 4.1 Key Regulations
+Tools for environmental and performance analysis during concept/schematic design phases. These tools help architects optimize designs before detailed planning but lack competition-specific workflows.
+
+### 4.1 Overview
+
+Early design analysis tools focus on **rapid feedback loops** during concept development — analyzing sun exposure, energy performance, daylight, wind, and embodied carbon while geometry is still flexible. They serve individual projects, not multi-entry competition evaluation.
+
+### 4.2 Tool Listing
+
+| Tool | Developer | Country | Type | Key Features | Pricing |
+|------|-----------|---------|------|--------------|---------|
+| **Autodesk Forma** | Autodesk | US/NO | SaaS | AI-powered site analysis, daylight/wind/noise studies, generative design, Revit integration | Part of AEC Collection or standalone subscription |
+| **cove.tool** | cove.tool | US | SaaS | ML-driven energy optimization, 30-min analysis vs 150hr manual, LEED/WELL/Passive House support | From $899/year |
+| **Sefaira** | Trimble (SketchUp) | UK/US | Plugin | EnergyPlus-based energy simulation, daylighting, HVAC sizing, SketchUp/Revit integration | Subscription with SketchUp |
+| **CAALA** | CAALA GmbH | DE | SaaS | Real-time LCA (PLCA®), DGNB/KfW support, SketchUp/Rhino integration, 10x faster than traditional LCA | Quote-based |
+| **Ladybug Tools** | Open source | Global | Free plugin | Climate analysis, solar radiation, daylight (Radiance), energy (EnergyPlus), Grasshopper/Dynamo | Free (open source) |
+| **Honeybee** | Open source | Global | Free plugin | Advanced energy modeling, thermal comfort, connects to EnergyPlus/Radiance/OpenStudio | Free (open source) |
+| **Climate Studio** | Solemma | US | Plugin | Daylight simulation, LEED/WELL daylight credits, Rhino integration | Subscription |
+| **Archilyse** | Archilyse AG | CH | SaaS | AI architecture quality analysis, view/noise/daylight scoring, portfolio assessment | Quote-based (note: company inactive as of 2024) |
+| **Hive** | ETH Zürich | CH | Free plugin | Building energy systems design, teaching tool, Grasshopper integration | Free (research) |
+
+### 4.3 Key Players — Detail
+
+**Autodesk Forma** (formerly Spacemaker)
+- Acquired by Autodesk 2020, integrated with FormIt
+- AI-powered site analysis: daylight, wind, noise, solar potential
+- Generative design for massing optimization
+- Cloud collaboration via Forma Board
+- Strong Revit integration for detailed design handoff
+- Used by major firms (Cobe, Jacobs, Baker Barrios)
+
+**cove.tool**
+- Machine learning energy optimization
+- Reduces 150-hour modeling to 30 minutes
+- Supports LEED, WELL, Passive House, ASHRAE
+- Strong in US market, expanding globally
+- Revit/SketchUp plugins
+
+**Ladybug Tools**
+- 500,000+ downloads, 3rd most downloaded Grasshopper plugin
+- Open-source, community-driven development
+- Connects to EnergyPlus, Radiance, OpenFOAM
+- Used by leading firms (HOK, Woods Bagot) and universities (MIT, ETH)
+- Powerful but requires Rhino/Grasshopper expertise
+
+**CAALA**
+- ETH Zürich spinoff, Munich-based
+- Real-time LCA during early design (PLCA® methodology)
+- DGNB and KfW efficiency standard support
+- Targets architects, developers, portfolio managers
+- Closest adjacent competitor to Wettbewerb Cockpit in DACH
+
+### 4.4 Relationship to Wettbewerb Cockpit
+
+| Aspect | Early Design Tools | Wettbewerb Cockpit |
+|--------|-------------------|-------------------|
+| **Use case** | Single project optimization | Multi-entry comparison |
+| **User** | Design team (architects, engineers) | Jury / evaluation committee |
+| **Timing** | During design development | At submission evaluation |
+| **Output** | Design recommendations | Scoring, ranking, documentation |
+| **Workflow** | Iterative design feedback | Structured assessment |
+
+**Positioning opportunity:** Wettbewerb Cockpit could integrate outputs from early design tools (e.g., import CAALA LCA results, Forma analyses) as evidence supporting competition entries. This creates an ecosystem play rather than competition.
+
+---
+
+## 5. Adjacent Market Segment: ESG Portfolio Management Tools
+
+Tools for sustainability data management, ESG reporting, and decarbonization planning at portfolio scale. Used by asset managers, REITs, and institutional investors to track and report on building performance.
+
+### 5.1 Overview
+
+ESG portfolio management tools address **operational sustainability** — collecting consumption data, benchmarking against standards (GRESB, CRREM), generating compliance reports (SFDR, EU Taxonomy), and planning renovation roadmaps. They serve existing building portfolios, not competition-phase evaluation.
+
+### 5.2 Tool Listing
+
+| Tool | Developer | HQ | Focus | Key Features | Funding/Scale |
+|------|-----------|-----|-------|--------------|---------------|
+| **GRESB** | GRESB BV | NL | Benchmark | Global ESG benchmark for real estate, 2,200+ participants, $7T AUM covered | Industry standard |
+| **Predium** | Predium GmbH | DE | Portfolio ESG | ESG balance calculation, renovation roadmaps, GRESB/ECORE/DNK reporting, investment calculations | €20M+ raised (Series A 2024) |
+| **Deepki** | Deepki | FR | Data intelligence | ESG data platform, 5,000+ data connectors, climate risk analysis, EU presence | €150M+ raised |
+| **Measurabl** | Measurabl | US | Data platform | 18B+ sq ft covered, GRESB/SFDR/CDP reporting, Quantum Cloud, global leader | Market leader US |
+| **BuildingMinds** | BuildingMinds (Schindler) | DE | Portfolio optimization | AI-driven ESG data management, regulatory compliance, Schindler spinoff | Corporate-backed |
+| **Position Green** | Position Green | SE | Reporting | Multi-framework reporting (GRESB, GRI, EU Taxonomy), Nordic strength | Established |
+| **Alasco** | Alasco | DE | Cost + ESG | Construction cost management + ESG features, German market | €50M+ raised |
+| **Etainabl** | Etainabl | UK | SME-focused | Simplified ESG reporting for smaller portfolios | Growing |
+| **Scaler Global** | Scaler | UK | Reporting | GRESB/SFDR/CSRD reporting, audit-ready reports | Growing |
+| **EVORA Global** | EVORA | UK | Advisory + software | ESG consulting with software platform | Established |
+
+### 5.3 Key Players — Detail
+
+**GRESB**
+- Industry-standard benchmark since 2009
+- 2,200+ real estate participants, 800+ infrastructure
+- Covers $9 trillion in assets under management
+- Annual assessment cycle (April–July)
+- Drives market demand for ESG data tools
+
+**Predium** (Munich)
+- Founded 2021, Series A €13M (Nov 2024)
+- All-in-one ESG platform: data collection, analysis, action planning, reporting
+- Strong DACH focus: Deutsche Investment Group, Colliers, Baloise as customers
+- Supports GRESB, ECORE, DNK, EU Taxonomy
+- Renovation roadmap with investment calculations
+- Direct competitor positioning to Deepki in German market
+
+**Deepki** (Paris)
+- Founded 2014, €150M+ raised
+- Market leader in EU for ESG data intelligence
+- 5,000+ automated data connectors
+- Acquired Fabriq (UK energy efficiency) in 2022
+- Serves major institutional investors
+
+**Measurabl** (San Diego)
+- Founded 2013, market leader in US
+- 18 billion+ sq ft of real estate covered
+- 37% of world's top asset managers
+- Next-gen platform "Navigate" with AI-powered Quantum Cloud
+- Strong GRESB integration
+
+**BuildingMinds** (Berlin)
+- Schindler Group spinoff (2018)
+- AI/ML for portfolio optimization
+- Focus on regulatory compliance and benchmarking
+- Strong in DACH corporate market
+
+### 5.4 Market Dynamics
+
+**Consolidation trend:** The ESG software market is consolidating rapidly:
+- Deepki acquired Fabriq (2022)
+- Measurabl acquired Hatch Data
+- Conservice bought Goby
+- IBM acquired Envizi
+
+**Regulatory drivers:**
+- SFDR (Sustainable Finance Disclosure Regulation)
+- EU Taxonomy reporting requirements
+- CSRD (Corporate Sustainability Reporting Directive)
+- GRESB as de facto investor requirement
+
+### 5.5 Relationship to Wettbewerb Cockpit
+
+| Aspect | ESG Portfolio Tools | Wettbewerb Cockpit |
+|--------|---------------------|-------------------|
+| **Lifecycle stage** | Operational buildings | Pre-construction (competition) |
+| **Data type** | Actual consumption, emissions | Projected performance |
+| **User** | Asset managers, investors | Jury, competition organizers |
+| **Purpose** | Compliance, reporting, benchmarking | Evaluation, decision support |
+| **Scope** | Portfolio-wide | Single competition |
+
+**Positioning opportunity:** Wettbewerb Cockpit operates upstream of ESG portfolio tools. Competition winners become portfolio assets that later need ESG management. Potential integration: handoff of projected sustainability targets from competition to portfolio management system.
+
+---
+
+## 6. Regulatory Drivers
+
+### 6.1 Key Regulations
 
 | Regulation | Jurisdiction | Effective | Impact |
 |------------|--------------|-----------|--------|
@@ -145,7 +300,7 @@ No SaaS product combines:
 | **RPW 2013** | DE | Active | German competition regulations |
 | **BNB Standard** | DE | Active | Mandatory for federal buildings |
 
-### 4.2 Public Procurement Requirements
+### 6.2 Public Procurement Requirements
 
 | Authority | Standard | Requirement |
 |-----------|----------|-------------|
@@ -154,7 +309,7 @@ No SaaS product combines:
 | Cantons (CH) | SNBS/Minergie | Variable by canton |
 | Municipalities (DACH) | Variable | Increasing adoption |
 
-### 4.3 Market Timing
+### 6.3 Market Timing
 
 The regulatory environment creates a **window of opportunity**:
 - EPBD 2024 forces early-stage carbon assessment → demand for competition-phase tools
@@ -163,9 +318,9 @@ The regulatory environment creates a **window of opportunity**:
 
 ---
 
-## 5. Market Gap Analysis
+## 7. Market Gap Analysis
 
-### 5.1 Unmet Needs
+### 7.1 Unmet Needs
 
 | Need | Current Solution | Gap |
 |------|------------------|-----|
@@ -175,14 +330,14 @@ The regulatory environment creates a **window of opportunity**:
 | Assess embodied carbon at concept phase | Expert consultants, manual LCA | No competition-specific tool |
 | Collaborate as jury on evaluation | Email, shared drives | No purpose-built workflow |
 
-### 5.2 Why the Gap Exists
+### 7.2 Why the Gap Exists
 
 1. **Small market perception** — Competition evaluation seen as niche vs. certification market
 2. **Consulting dominance** — [phase eins]., RIBA capture high-value work as services
 3. **Free incumbent tools** — DGNB/SNBS tools are free but single-purpose
 4. **Recent regulatory shift** — Mandatory early-stage sustainability is new (EPBD 2024)
 
-### 5.3 Addressable Market Indicators
+### 7.3 Addressable Market Indicators
 
 | Metric | Value | Source |
 |--------|-------|--------|
@@ -193,13 +348,13 @@ The regulatory environment creates a **window of opportunity**:
 
 ---
 
-## 6. Unique Selling Proposition (USP)
+## 8. Unique Selling Proposition (USP)
 
-### 6.1 Primary Differentiator
+### 8.1 Primary Differentiator
 
 > **"The only platform connecting jury collaboration with sustainability frameworks at competition phase — where 70-80% of a building's environmental impact is determined."**
 
-### 6.2 USP Breakdown
+### 8.2 USP Breakdown
 
 | USP Element | Competitor Coverage | Defensibility |
 |-------------|---------------------|---------------|
@@ -209,7 +364,7 @@ The regulatory environment creates a **window of opportunity**:
 | Qualitative + Quantitative KPIs combined | None | Medium |
 | BIM viewer in competition context | None | Medium |
 
-### 6.3 Competitive Moats
+### 8.3 Competitive Moats
 
 1. **Regulatory alignment** — Deep integration with SIA, SNBS, DGNB standards
 2. **Workflow specificity** — Built for jury process, not retrofitted
@@ -218,9 +373,9 @@ The regulatory environment creates a **window of opportunity**:
 
 ---
 
-## 7. Pricing Benchmarks
+## 9. Pricing Benchmarks
 
-### 7.1 Adjacent Market Pricing
+### 9.1 Adjacent Market Pricing
 
 | Product | Model | Price Range |
 |---------|-------|-------------|
@@ -230,7 +385,7 @@ The regulatory environment creates a **window of opportunity**:
 | DGNB System | Free | Certification fees separate |
 | [phase eins]. consulting | Project-based | €10,000–100,000+ |
 
-### 7.2 Suggested Positioning
+### 9.2 Suggested Positioning
 
 | Tier | Target | Price Point | Rationale |
 |------|--------|-------------|-----------|
@@ -240,9 +395,9 @@ The regulatory environment creates a **window of opportunity**:
 
 ---
 
-## 8. Strategic Recommendations
+## 10. Strategic Recommendations
 
-### 8.1 Go-to-Market Priority
+### 10.1 Go-to-Market Priority
 
 | Priority | Segment | Rationale |
 |----------|---------|-----------|
@@ -251,7 +406,7 @@ The regulatory environment creates a **window of opportunity**:
 | 3 | Swiss architecture firms | Influencers, potential upsell path |
 | 4 | Private developers (DACH) | ESG pressure, faster decisions |
 
-### 8.2 Product Roadmap Priorities
+### 10.2 Product Roadmap Priorities
 
 | Feature | Priority | Competitive Impact |
 |---------|----------|-------------------|
@@ -261,7 +416,7 @@ The regulatory environment creates a **window of opportunity**:
 | SNARC methodology | Medium | Swiss competition-specific |
 | API for LCA tool integration | Medium | Ecosystem play vs. One Click LCA |
 
-### 8.3 Risk Factors
+### 10.3 Risk Factors
 
 | Risk | Likelihood | Mitigation |
 |------|------------|------------|
@@ -272,7 +427,7 @@ The regulatory environment creates a **window of opportunity**:
 
 ---
 
-## 9. Conclusion
+## 11. Conclusion
 
 **Market assessment: Attractive opportunity with validated demand and no direct competition.**
 
@@ -288,14 +443,33 @@ The intersection of architectural competition management and sustainability eval
 
 ## References
 
+### Competition & Sustainability Tools
 - Konkurado: https://konkurado.ch
 - ARCH-E: https://arch-e.eu
 - DGNB System: https://www.dgnb.de
 - One Click LCA: https://oneclicklca.com
 - CAALA: https://caala.de
+
+### Early Design Analysis Tools
+- Autodesk Forma: https://www.autodesk.com/products/forma
+- cove.tool: https://www.covetool.com
+- Sefaira: https://sefaira.com
+- Ladybug Tools: https://www.ladybug.tools
+- Archilyse: https://www.archilyse.com (inactive)
+
+### ESG Portfolio Management Tools
+- GRESB: https://www.gresb.com
+- Predium: https://www.predium.de
+- Deepki: https://www.deepki.com
+- Measurabl: https://www.measurabl.com
+- BuildingMinds: https://www.buildingminds.com
+- Position Green: https://www.positiongreen.com
+
+### Regulatory Sources
 - EPBD 2024: EU Official Journal
 - Swiss CO₂ Act: BAFU
 - Swiss BöB: Bundesgesetz über das öffentliche Beschaffungswesen
+- EU Taxonomy: European Commission
 
 ---
 
